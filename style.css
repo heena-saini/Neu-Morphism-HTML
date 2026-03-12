@@ -1,0 +1,130 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#9fe7ff84;
+}
+
+/* Phone */
+
+.phone{
+width:320px;
+height:620px;
+padding:20px;
+border-radius:35px;
+background:#e0e5ec;
+box-shadow:15px 15px 30px #a3b1c6,-15px -15px 30px #ffffff;
+display:flex;
+flex-direction:column;
+}
+
+/* Status Bar */
+
+.status-bar{
+display:flex;
+justify-content:space-between;
+font-size:14px;
+margin-bottom:10px;
+color:#555;
+}
+
+/* Clock */
+
+.clock{
+text-align:center;
+margin-bottom:15px;
+}
+
+.clock h1{
+font-size:42px;
+color:#333;
+}
+
+.clock p{
+color:#666;
+font-size:14px;
+}
+
+/* Widget */
+
+.widget{
+margin:10px 0;
+padding:12px;
+border-radius:15px;
+background:#e0e5ec;
+
+box-shadow:
+inset 6px 6px 12px #a3b1c6,
+inset -6px -6px 12px #ffffff;
+
+text-align:center;
+}
+
+/* Search */
+
+.search{
+margin:12px 0;
+}
+
+.search input{
+width:100%;
+padding:8px;
+border:none;
+border-radius:12px;
+outline:none;
+
+background:#e0e5ec;
+
+box-shadow:
+inset 5px 5px 10px #a3b1c6,
+inset -5px -5px 10px #ffffff;
+}
+
+/* Apps Grid */
+
+.apps{
+margin-top:10px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+/* App Icon */
+
+.app{
+width:55px;
+height:55px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+border-radius:15px;
+background:#e0e5ec;
+box-shadow:
+6px 6px 12px #a3b1c6,
+-6px -6px 12px #ffffff;
+}
+
+/* Dock */
+
+.dock{
+margin-top:auto;
+padding:10px;
+border-radius:20px;
+display:flex;
+justify-content:space-around;
+background:#e0e5ec;
+box-shadow:inset 6px 6px 12px #a3b1c6,inset -6px -6px 12px #ffffff;
+}
+
+.dock-app{
+font-size:22px;
+}
